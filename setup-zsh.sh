@@ -94,8 +94,10 @@ if ! incremental; then
 
     mkdir -p "$ZSH_CUSTOM/plugins" "$ZSH_CUSTOM/themes"
 
-    # fzf-tab: the only non-builtin plugin the live .zshrc loads
+    # Non-builtin plugins the live .zshrc loads
     clone_if_missing fzf-tab https://github.com/Aloxaf/fzf-tab "$ZSH_CUSTOM/plugins/fzf-tab"
+    clone_if_missing zsh-autosuggestions https://github.com/zsh-users/zsh-autosuggestions \
+        "$ZSH_CUSTOM/plugins/zsh-autosuggestions"
 
     # Spaceship prompt
     clone_if_missing "Spaceship prompt" https://github.com/spaceship-prompt/spaceship-prompt.git \
