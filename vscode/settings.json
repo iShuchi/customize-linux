@@ -40,7 +40,7 @@
     ],
   },
   "C_Cpp.formatting": "clangFormat",
-  "C_Cpp.clang_format_path": "__HOME__/.local/bin/clang-format",
+  "C_Cpp.clang_format_path": "${userHome}/.local/bin/clang-format",
   "C_Cpp.clang_format_style": "file",
   "C_Cpp.clang_format_fallbackStyle": "Google",
   "C_Cpp.default.cppStandard": "c++17",
@@ -70,9 +70,13 @@
   },
   "python.defaultInterpreterPath": "/bin/python3",
   "python.languageServer": "Pylance",
+  "python.analysis.extraPaths": [
+    "/opt/ros/humble/lib/python3.10/site-packages",
+    "/opt/ros/humble/local/lib/python3.10/dist-packages"
+   ],
   "black-formatter.args": ["--line-length=88"],
-  "black-formatter.path": ["__HOME__/.local/bin/black"],
-  "ruff.path": ["__HOME__/.local/bin/ruff"],
+  "black-formatter.path": ["${userHome}/.local/bin/black"],
+  "ruff.path": ["${userHome}/.local/bin/ruff"],
   "ruff.lint.enable": true,
   "ruff.organizeImports": true,
   // ─────────────────────────────────────────────────────────────
@@ -84,7 +88,7 @@
     "editor.formatOnType": true,
     "editor.formatOnPaste": true,
     "editor.rulers": [
-      {
+       {
         "column": 80,
         "color": "#80808075",
       },
