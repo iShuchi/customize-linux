@@ -40,7 +40,7 @@
     ],
   },
   "C_Cpp.formatting": "clangFormat",
-  "C_Cpp.clang_format_path": "${userHome}/.local/bin/clang-format",
+  "C_Cpp.clang_format_path": "__HOME__/.local/bin/clang-format",
   "C_Cpp.clang_format_style": "file",
   "C_Cpp.clang_format_fallbackStyle": "Google",
   "C_Cpp.default.cppStandard": "c++17",
@@ -75,8 +75,8 @@
     "/opt/ros/humble/local/lib/python3.10/dist-packages"
    ],
   "black-formatter.args": ["--line-length=88"],
-  "black-formatter.path": ["${userHome}/.local/bin/black"],
-  "ruff.path": ["${userHome}/.local/bin/ruff"],
+  "black-formatter.path": ["__HOME__/.local/bin/black"],
+  "ruff.path": ["__HOME__/.local/bin/ruff"],
   "ruff.lint.enable": true,
   "ruff.organizeImports": true,
   // ─────────────────────────────────────────────────────────────
