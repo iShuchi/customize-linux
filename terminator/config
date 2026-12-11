@@ -10,10 +10,10 @@
 [keybindings]
   split_horiz = <Primary><Shift>h
   split_vert = <Primary><Shift>v
-  close_term = <Primary>q
+  close_term = <Primary><Shift>q
   copy = <Primary>c
   paste = <Primary>v
-  close_window = <Primary>x
+  close_window = <Primary>e
   toggle_zoom = <Primary><Shift>z
 [profiles]
   [[default]]
