@@ -15,6 +15,7 @@
   paste = <Primary>v
   close_window = <Primary>e
   toggle_zoom = <Primary><Shift>z
+  scaled_zoom = ""
 [profiles]
   [[default]]
     cursor_color = "#aaaaaa"
